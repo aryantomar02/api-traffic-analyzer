@@ -1,0 +1,37 @@
+# ---------------- Python ----------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# Virtual environments
+venv/
+.env/
+.env.*
+
+# ---------------- Database ----------------
+*.db
+*.sqlite3
+
+# ---------------- Logs ----------------
+*.log
+
+# ---------------- OS files ----------------
+.DS_Store
+Thumbs.db
+
+# ---------------- IDE / Editor ----------------
+.vscode/
+.idea/
+
+# ---------------- Streamlit ----------------
+.streamlit/
+
+# ---------------- Secrets / API Keys ----------------
+config/apis.json
+
+# ---------------- Misc ----------------
+*.bak
+*.swp
+*.tmp
